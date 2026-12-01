@@ -4363,10 +4363,6 @@ animeMovies:
       tmdbid: 0
       malid: 50740
 
-    - mainTitle: 'Yamato yo, Towa ni: Rebel 3199'
-      tmdbid: 0
-      malid: 50855
-
     - mainTitle: Kakurenbo (2012)
       tmdbid: 0
       malid: 50914
@@ -6555,10 +6551,6 @@ animeMovies:
       tmdbid: 0
       malid: 62549
 
-    - mainTitle: Girls Band Cry Movie 2
-      tmdbid: 0
-      malid: 62550
-
     - mainTitle: Tanglang
       tmdbid: 0
       malid: 62575
@@ -6795,7 +6787,7 @@ animeMovies:
       tmdbid: 0
       malid: 64280
 
-    - mainTitle: Paradox Live the Animation Movie
+    - mainTitle: Paradox Live the Movie
       tmdbid: 0
       malid: 64317
 
@@ -6991,11 +6983,11 @@ animeMovies:
       tmdbid: 0
       malid: 65203
 
-    - mainTitle: 'Shinseiki GPX Cyber Formula: Early Days Renewal Movie Edition'
+    - mainTitle: 'Future GPX Cyber Formula: Early Days Renewal Movie Edition'
       tmdbid: 0
       malid: 65246
 
-    - mainTitle: Shinseiki GPX Cyber Formula Asurada
+    - mainTitle: Future GPX Cyber Formula Asurada
       tmdbid: 0
       malid: 65247
 
@@ -7038,4 +7030,64 @@ animeMovies:
     - mainTitle: Bekkanko Oni
       tmdbid: 0
       malid: 65295
+
+    - mainTitle: 'Bocchi the Rock! Movie: Hoshi no Ashiato'
+      tmdbid: 0
+      malid: 65302
+
+    - mainTitle: Tsutsuji no Saka
+      tmdbid: 0
+      malid: 65306
+
+    - mainTitle: Day of Judgement
+      tmdbid: 0
+      malid: 65307
+
+    - mainTitle: Nokoru Mono ni Tsuite
+      tmdbid: 0
+      malid: 65321
+
+    - mainTitle: Renai Discourse
+      tmdbid: 0
+      malid: 65334
+
+    - mainTitle: Spy x Family Movie 2
+      tmdbid: 0
+      malid: 65351
+
+    - mainTitle: My Life as a Dog
+      tmdbid: 0
+      malid: 65410
+
+    - mainTitle: Nennen
+      tmdbid: 0
+      malid: 65424
+
+    - mainTitle: Banana no Kawa de Subette Korobu Usagi Movie
+      tmdbid: 0
+      malid: 65439
+
+    - mainTitle: Final Re:Quest The Movie
+      tmdbid: 0
+      malid: 65453
+
+    - mainTitle: Geumgangsan Palseonnyeo
+      tmdbid: 0
+      malid: 65520
+
+    - mainTitle: Long Xin Shaonu
+      tmdbid: 0
+      malid: 65532
+
+    - mainTitle: Bai Niao Yi
+      tmdbid: 0
+      malid: 65533
+
+    - mainTitle: Nancy de Zaochen
+      tmdbid: 0
+      malid: 65558
+
+    - mainTitle: 'Zhu Zhu Xia: Hai Yang Ri Ji'
+      tmdbid: 0
+      malid: 65559
 
