@@ -7344,7 +7344,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 1391
-      title: Shinseiki GPX Cyber Formula
+      title: Future GPX Cyber Formula
       type: tv
       tvdbid: 82595
       tvdbseason: 1
@@ -42269,7 +42269,7 @@ AnimeMap:
 
     - malid: 50855
       title: 'Yamato yo, Towa ni: Rebel 3199'
-      type: movie
+      type: ova
       tvdbid: 259675
       tvdbseason: 4
       start: 0
@@ -52630,7 +52630,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 64694
-      title: Senren＊Banka
+      title: Senren*Banka
       type: tv
       tvdbid: 480865
       tvdbseason: 1
