@@ -4191,7 +4191,7 @@ animeMovies:
       tmdbid: 0
       malid: 9790
 
-    - mainTitle: Atashinchi Movie
+    - mainTitle: Atashin'chi Movie
       tmdbid: 0
       malid: 9795
 
@@ -19799,6 +19799,10 @@ animeMovies:
       tmdbid: 0
       malid: 62690
 
+    - mainTitle: 'Jian Lai Movie: Shisan Zhi Zheng'
+      tmdbid: 0
+      malid: 62729
+
     - mainTitle: Rakugaki
       tmdbid: 0
       malid: 62777
@@ -20115,7 +20119,7 @@ animeMovies:
       tmdbid: 0
       malid: 64243
 
-    - mainTitle: 'Takopii no Genzai Movie: Arigatou, Mata Ashita'
+    - mainTitle: 'Takopii no Genzai: Arigatou, Mata Ashita'
       tmdbid: 0
       malid: 64266
 
@@ -20518,4 +20522,24 @@ animeMovies:
     - mainTitle: 'Zhu Zhu Xia: Hai Yang Ri Ji'
       tmdbid: 0
       malid: 65559
+
+    - mainTitle: 'Hinona no Koro: Corona no Hi no'
+      tmdbid: 0
+      malid: 65588
+
+    - mainTitle: 'Meitantei Conan Movie 30: Futari no Sherlock'
+      tmdbid: 0
+      malid: 65603
+
+    - mainTitle: Jump+ Shorts
+      tmdbid: 0
+      malid: 65617
+
+    - mainTitle: Ave Mujica Manner Kouza Gekijou
+      tmdbid: 0
+      malid: 65629
+
+    - mainTitle: 'Douluo Dalu Movie: Shen Jie Chuanshuo'
+      tmdbid: 0
+      malid: 65631
 

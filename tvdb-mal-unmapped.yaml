@@ -18315,7 +18315,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 4054
-      title: Norimono Oukoku BuBu ChaCha
+      title: BuBu ChaCha
       type: tv
       tvdbid: 0
       tvdbseason: 0
@@ -31158,7 +31158,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 8415
-      title: Oi! Ryouma
+      title: Ooi! Ryouma
       type: tv
       tvdbid: 0
       tvdbseason: 0
@@ -35154,7 +35154,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 9795
-      title: Atashinchi Movie
+      title: Atashin'chi Movie
       type: movie
       tvdbid: 0
       tvdbseason: 0
@@ -189846,7 +189846,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 58056
-      title: 'Yi Ren Zhi Xia: Xiu Tie Chong Xian'
+      title: 'Yi Ren Zhi Xia Movie: Xiu Tie Chong Xian'
       type: ona
       tvdbid: 0
       tvdbseason: 0
@@ -197226,7 +197226,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 59637
-      title: Huo Wang
+      title: Huowang
       type: ona
       tvdbid: 0
       tvdbseason: 0
@@ -200970,7 +200970,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 60434
-      title: 'Juedai Shuang Jiao: Tian Wai You Tian'
+      title: 'Juedai Shuang Jiao Movie: Tian Wai You Tian'
       type: ona
       tvdbid: 0
       tvdbseason: 0
@@ -209638,7 +209638,7 @@ AnimeMap:
 
     - malid: 62187
       title: Akuyaku Reijou no Tsuihougo! Kyoukai Kaikaku Gohan de Yuuyuu Sister-gurashi
-      type: unknown
+      type: tv
       tvdbid: 0
       tvdbseason: 0
       start: 0
@@ -212428,7 +212428,7 @@ AnimeMap:
 
     - malid: 62729
       title: 'Jian Lai Movie: Shisan Zhi Zheng'
-      type: ona
+      type: movie
       tvdbid: 0
       tvdbseason: 0
       start: 0
@@ -215470,7 +215470,7 @@ AnimeMap:
 
     - malid: 63350
       title: Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu
-      type: tv
+      type: ona
       tvdbid: 0
       tvdbseason: 0
       start: 0
@@ -217664,6 +217664,15 @@ AnimeMap:
       useMapping: false
       animeMapping: []
 
+    - malid: 63893
+      title: Ego
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
     - malid: 63896
       title: 'Tokusou Gattai Robo Jobraver: Gyakushuu no Joker!'
       type: ona
@@ -219213,7 +219222,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 64266
-      title: 'Takopii no Genzai Movie: Arigatou, Mata Ashita'
+      title: 'Takopii no Genzai: Arigatou, Mata Ashita'
       type: movie
       tvdbid: 0
       tvdbseason: 0
@@ -223370,6 +223379,15 @@ AnimeMap:
       useMapping: false
       animeMapping: []
 
+    - malid: 65090
+      title: P-Oshikatsu Kyoudan e Youkoso
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
     - malid: 65091
       title: Watashi no Me ni Utsuru Tsumi, Anata no Me ni Utsuru Watashi
       type: movie
@@ -224650,7 +224668,7 @@ AnimeMap:
 
     - malid: 65325
       title: Karada ni Ii Otoko
-      type: tv
+      type: ona
       tvdbid: 0
       tvdbseason: 0
       start: 0
@@ -224659,7 +224677,7 @@ AnimeMap:
 
     - malid: 65326
       title: 'Hagure Idol: Jigoku-hen'
-      type: tv
+      type: ona
       tvdbid: 0
       tvdbseason: 0
       start: 0
@@ -224972,9 +224990,27 @@ AnimeMap:
       useMapping: false
       animeMapping: []
 
+    - malid: 65489
+      title: ANAtomie
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
     - malid: 65491
       title: 'Garou Densetsu: CotW - Laocorn'
       type: pv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65493
+      title: Ashita ga Arusa
+      type: music
       tvdbid: 0
       tvdbseason: 0
       start: 0
@@ -225020,6 +225056,24 @@ AnimeMap:
     - malid: 65499
       title: Ginga Nagareboshi Gin (OVA)
       type: ova
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65502
+      title: Yorunite
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65503
+      title: Utagoe wa Kimi Iro
+      type: music
       tvdbid: 0
       tvdbseason: 0
       start: 0
@@ -225260,6 +225314,42 @@ AnimeMap:
       useMapping: false
       animeMapping: []
 
+    - malid: 65541
+      title: Senpuuki Vibrato feat. Fukuwa
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65542
+      title: Senpuuki Vibrato
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65543
+      title: Neoki Yashinoki feat. Ririmu Makaino
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65546
+      title: Surprise Box
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
     - malid: 65548
       title: FUNtasic Precure!
       type: tv
@@ -225341,9 +225431,342 @@ AnimeMap:
       useMapping: false
       animeMapping: []
 
+    - malid: 65566
+      title: Hitozuma Ona Pet Yukino-san Chounaikai Onsen Ryokou Zenra Bus Guide!
+      type: ova
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65567
+      title: Otaku Tomodachi to no Sex wa Saikou ni Kimochi Ii The Animation
+      type: ova
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65568
+      title: Sakura Saku Chiru Hanabira
+      type: ova
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65569
+      title: Kounai de Ichiban Kawaikute Ichiban Oppai ga Dekakute Ichiban Okazu ni Sareteru Ichiban Sukebe na Etou-san
+      type: ova
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65575
+      title: Chu-Chu-Chu
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65576
+      title: Bishoujo OL Noya Cutey Hayaku
+      type: cm
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
     - malid: 65584
       title: 'Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta'
       type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65585
+      title: Umineko no Naku Koro ni (Shinsaku Animation)
+      type: unknown
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65588
+      title: 'Hinona no Koro: Corona no Hi no'
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65589
+      title: Frypan DJ!
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65590
+      title: Ano Door no Mukou ni
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65591
+      title: Zettai Seiten!!
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65594
+      title: Halo (2026)
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65596
+      title: Fujifilm FX Cassette CMs
+      type: cm
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65597
+      title: Hitokoto Gekijou
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65599
+      title: Evergreen
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65600
+      title: Koe ga Dasenai Shoujo wa "Kanojo ga Yasashisugiru" to Omotteiru
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65601
+      title: Neko Neko Sangokushi
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65602
+      title: Eikyuu Shimei Onegaishimasu!
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65603
+      title: 'Meitantei Conan Movie 30: Futari no Sherlock'
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65605
+      title: Shinkalion Trads
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65606
+      title: Pulse (2026)
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65608
+      title: Kuru Hi mo Neko Me~waku
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65609
+      title: Apicchaumon
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65610
+      title: Kamisama Harassment
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65612
+      title: Owattanuki
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65613
+      title: Koudo ni Hattatsu shita Igaku wa Mahou to Kubetsu ga Tsukanai
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65614
+      title: Esper Mami (2027)
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65615
+      title: Ninja Skooler Pilot Film
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65616
+      title: 'Uchuu Senkan Yamato: Kanketsu-hen Zero - Mugen Kouro'
+      type: unknown
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65617
+      title: Jump+ Shorts
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65618
+      title: The Lost Seasons
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65620
+      title: Toushin Tenseiki
+      type: unknown
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65622
+      title: Sotsugyou Album no Kanojo-tachi
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65623
+      title: Mini Purple
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65629
+      title: Ave Mujica Manner Kouza Gekijou
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65630
+      title: Kuma no Gakkou no Chiisana Ohanashi
+      type: special
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65631
+      title: 'Douluo Dalu Movie: Shen Jie Chuanshuo'
+      type: movie
       tvdbid: 0
       tvdbseason: 0
       start: 0

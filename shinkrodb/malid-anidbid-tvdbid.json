@@ -5208,7 +5208,7 @@
       "releaseDate": "2001-12-25"
    },
    {
-      "title": "Denshin Mamotte Shugogetten",
+      "title": "Denshin Mamotte Shugogetten!",
       "malid": 660,
       "anidbid": 622,
       "type": "ova",
@@ -24317,6 +24317,7 @@
    },
    {
       "title": "Jungle no Ouja Tar-chan",
+      "enTitle": "Jungle King Tar-chan",
       "malid": 3418,
       "anidbid": 4040,
       "tvdbid": 227901,
@@ -27827,7 +27828,7 @@
       "releaseDate": "2008-04-25"
    },
    {
-      "title": "Norimono Oukoku BuBu ChaCha",
+      "title": "BuBu ChaCha",
       "malid": 4054,
       "anidbid": 2770,
       "type": "tv",
@@ -42347,7 +42348,7 @@
       "releaseDate": "2010-04-04"
    },
    {
-      "title": "Oi! Ryouma",
+      "title": "Ooi! Ryouma",
       "enTitle": "Rainbow Samurai",
       "malid": 8415,
       "anidbid": 3638,
@@ -46334,7 +46335,7 @@
       "releaseDate": "2010-08-23"
    },
    {
-      "title": "Atashinchi Movie",
+      "title": "Atashin'chi Movie",
       "malid": 9795,
       "anidbid": 3608,
       "type": "movie",
@@ -93754,7 +93755,7 @@
    },
    {
       "title": "Yoru wa Mijikashi Arukeyo Otome",
-      "enTitle": "Night Is Short, Walk on Girl",
+      "enTitle": "The Night Is Short, Walk on Girl",
       "malid": 34537,
       "anidbid": 12647,
       "type": "movie",
@@ -109981,7 +109982,7 @@
       "malid": 38163,
       "anidbid": 14259,
       "type": "ona",
-      "releaseDate": "2019-11-22"
+      "releaseDate": "2019-11-23"
    },
    {
       "title": "Kiss made, Ato 1-byou.",
@@ -186331,7 +186332,7 @@
       "malid": 57557,
       "anidbid": 18325,
       "type": "ona",
-      "releaseDate": "2027-02"
+      "releaseDate": "2027-02-04"
    },
    {
       "title": "MF Ghost 2nd Season",
@@ -188435,7 +188436,7 @@
       "releaseDate": "2024-02-11"
    },
    {
-      "title": "Yi Ren Zhi Xia: Xiu Tie Chong Xian",
+      "title": "Yi Ren Zhi Xia Movie: Xiu Tie Chong Xian",
       "enTitle": "The Outcast Special",
       "malid": 58056,
       "type": "ona",
@@ -195187,7 +195188,7 @@
       "releaseDate": "2025-04-06"
    },
    {
-      "title": "Huo Wang",
+      "title": "Huowang",
       "malid": 59637,
       "type": "ona",
       "releaseDate": "2026-12-05"
@@ -196471,7 +196472,7 @@
       "malid": 59928,
       "anidbid": 18876,
       "type": "tv",
-      "releaseDate": "2027-01"
+      "releaseDate": "2027-01-14"
    },
    {
       "title": "Kaguya-hime",
@@ -198673,7 +198674,7 @@
       "releaseDate": "1979-06-05"
    },
    {
-      "title": "Juedai Shuang Jiao: Tian Wai You Tian",
+      "title": "Juedai Shuang Jiao Movie: Tian Wai You Tian",
       "enTitle": "Legendary Twins Special",
       "malid": 60434,
       "type": "ona",
@@ -202117,7 +202118,7 @@
       "anidbid": 19192,
       "tvdbid": 460935,
       "type": "tv",
-      "releaseDate": "2027-01"
+      "releaseDate": "2027-01-12"
    },
    {
       "title": "Cash",
@@ -206465,10 +206466,12 @@
    },
    {
       "title": "Akuyaku Reijou no Tsuihougo! Kyoukai Kaikaku Gohan de Yuuyuu Sister-gurashi",
+      "enTitle": "I Was Exiled as a Villainess!",
       "malid": 62187,
       "anidbid": 19519,
-      "type": "unknown",
-      "releaseDate": ""
+      "tvdbid": 466552,
+      "type": "tv",
+      "releaseDate": "2027"
    },
    {
       "title": "Kaketa Tsuki no Mercedes",
@@ -208941,7 +208944,7 @@
       "title": "Jian Lai Movie: Shisan Zhi Zheng",
       "enTitle": "The Swords: The 13th Sword",
       "malid": 62729,
-      "type": "ona",
+      "type": "movie",
       "releaseDate": "2027"
    },
    {
@@ -210979,7 +210982,7 @@
       "malid": 63193,
       "anidbid": 19799,
       "type": "tv",
-      "releaseDate": "2027-01"
+      "releaseDate": "2027-01-09"
    },
    {
       "title": "GUSH 20-shuunen Kinen Short Animation",
@@ -211635,9 +211638,8 @@
       "enTitle": "My Sword Saint Master Is Too Cute to Live With!",
       "malid": 63350,
       "anidbid": 19839,
-      "tvdbid": 472832,
-      "type": "tv",
-      "releaseDate": "2027-01"
+      "type": "ona",
+      "releaseDate": "2027-01-04"
    },
    {
       "title": "Onegai AiPri",
@@ -212906,7 +212908,7 @@
       "malid": 63706,
       "anidbid": 19943,
       "type": "tv",
-      "releaseDate": "2027-01"
+      "releaseDate": "2027-01-10"
    },
    {
       "title": "Komekami! Girls",
@@ -213576,6 +213578,13 @@
       "releaseDate": "2026-04-02"
    },
    {
+      "title": "Ego",
+      "enTitle": "Ego",
+      "malid": 63893,
+      "type": "music",
+      "releaseDate": "2026-04-02"
+   },
+   {
       "title": "Tokusou Gattai Robo Jobraver: Gyakushuu no Joker!",
       "malid": 63896,
       "type": "ona",
@@ -213914,7 +213923,7 @@
       "anidbid": 20020,
       "tvdbid": 477053,
       "type": "tv",
-      "releaseDate": "2027-01"
+      "releaseDate": "2027-01-04"
    },
    {
       "title": "Ginga Tetsudou 999: Glass no Clair 3D",
@@ -214783,7 +214792,7 @@
       "releaseDate": "2023-05-20"
    },
    {
-      "title": "Takopii no Genzai Movie: Arigatou, Mata Ashita",
+      "title": "Takopii no Genzai: Arigatou, Mata Ashita",
       "malid": 64266,
       "type": "movie",
       "releaseDate": "2026-11-27"
@@ -215797,7 +215806,7 @@
       "malid": 64524,
       "anidbid": 20150,
       "type": "tv",
-      "releaseDate": "2027-01"
+      "releaseDate": "2027-01-05"
    },
    {
       "title": "Soara to Mamono no Ie",
@@ -215949,7 +215958,7 @@
       "malid": 64555,
       "anidbid": 20170,
       "type": "tv",
-      "releaseDate": "2027-01"
+      "releaseDate": "2027-01-09"
    },
    {
       "title": "Ryuugeshou no Shinobi",
@@ -216172,7 +216181,7 @@
       "malid": 64608,
       "anidbid": 20196,
       "type": "tv",
-      "releaseDate": "2027-01"
+      "releaseDate": "2027-01-07"
    },
    {
       "title": "PetitCure: Gekijou Manner Movie",
@@ -216282,7 +216291,7 @@
       "enTitle": "Yura Yura Queen",
       "malid": 64643,
       "type": "tv",
-      "releaseDate": ""
+      "releaseDate": "2027-04"
    },
    {
       "title": "My Love",
@@ -216504,7 +216513,7 @@
       "title": "Senren*Banka",
       "malid": 64694,
       "type": "tv",
-      "releaseDate": "2027"
+      "releaseDate": "2027-04"
    },
    {
       "title": "Odoru Sennen Kazoku",
@@ -216863,7 +216872,7 @@
       "malid": 64782,
       "anidbid": 20263,
       "type": "tv",
-      "releaseDate": "2027-01"
+      "releaseDate": "2027-01-11"
    },
    {
       "title": "Hitotsu ni Naru Koe",
@@ -217060,7 +217069,7 @@
       "title": "Maiden Blood",
       "malid": 64844,
       "type": "tv",
-      "releaseDate": "2027"
+      "releaseDate": "2027-04"
    },
    {
       "title": "Fate/strange Fake (Shin Series)",
@@ -217982,6 +217991,12 @@
       "releaseDate": "2026-09-30"
    },
    {
+      "title": "P-Oshikatsu Kyoudan e Youkoso",
+      "malid": 65090,
+      "type": "music",
+      "releaseDate": "2026-09-30"
+   },
+   {
       "title": "Watashi no Me ni Utsuru Tsumi, Anata no Me ni Utsuru Watashi",
       "enTitle": "The Sin in My Eyes, the Me in Your Eyes",
       "malid": 65091,
@@ -218474,6 +218489,7 @@
       "title": "NullMeta",
       "malid": 65214,
       "anidbid": 20495,
+      "tvdbid": 484002,
       "type": "tv",
       "releaseDate": "2027"
    },
@@ -218900,15 +218916,15 @@
       "title": "Karada ni Ii Otoko",
       "enTitle": "He Does a Body Good",
       "malid": 65325,
-      "type": "tv",
-      "releaseDate": "2027-01"
+      "type": "ona",
+      "releaseDate": "2026-12-11"
    },
    {
       "title": "Hagure Idol: Jigoku-hen",
       "malid": 65326,
       "anidbid": 20528,
-      "type": "tv",
-      "releaseDate": "2027-01"
+      "type": "ona",
+      "releaseDate": "2027-01-04"
    },
    {
       "title": "Harajuku Himegoto House",
@@ -219058,7 +219074,7 @@
       "malid": 65437,
       "anidbid": 20546,
       "type": "tv",
-      "releaseDate": "2027-01"
+      "releaseDate": "2027-01-08"
    },
    {
       "title": "Banana no Kawa de Subette Korobu Usagi Movie",
@@ -219134,11 +219150,24 @@
       "releaseDate": ""
    },
    {
+      "title": "ANAtomie",
+      "malid": 65489,
+      "type": "music",
+      "releaseDate": "2026-11-18"
+   },
+   {
       "title": "Garou Densetsu: CotW - Laocorn",
       "enTitle": "Fatal Fury: City of the Wolves - Laocorn Trailer",
       "malid": 65491,
       "type": "pv",
       "releaseDate": "2026-11-19"
+   },
+   {
+      "title": "Ashita ga Arusa",
+      "enTitle": "There's Always Tomorrow",
+      "malid": 65493,
+      "type": "music",
+      "releaseDate": "2026-04-21"
    },
    {
       "title": "Jimoto no Ijimekko-tachi ni Shikaeshi Shiyou to Shitara, Betsu no Tatakai ga Hajimatta.",
@@ -219169,6 +219198,19 @@
       "malid": 65499,
       "type": "ova",
       "releaseDate": "1986"
+   },
+   {
+      "title": "Yorunite",
+      "malid": 65502,
+      "type": "music",
+      "releaseDate": "2026-04-21"
+   },
+   {
+      "title": "Utagoe wa Kimi Iro",
+      "enTitle": "The Singing Voice Is Your Color",
+      "malid": 65503,
+      "type": "music",
+      "releaseDate": "2026-07-02"
    },
    {
       "title": "Tamon-kun Ima Docchi!? 2nd Season",
@@ -219346,9 +219388,34 @@
       "releaseDate": ""
    },
    {
+      "title": "Senpuuki Vibrato feat. Fukuwa",
+      "malid": 65541,
+      "type": "music",
+      "releaseDate": "2026-08-25"
+   },
+   {
+      "title": "Senpuuki Vibrato",
+      "malid": 65542,
+      "type": "music",
+      "releaseDate": "2026-08-07"
+   },
+   {
+      "title": "Neoki Yashinoki feat. Ririmu Makaino",
+      "malid": 65543,
+      "type": "music",
+      "releaseDate": "2026-09-22"
+   },
+   {
+      "title": "Surprise Box",
+      "malid": 65546,
+      "type": "music",
+      "releaseDate": "2026-10-18"
+   },
+   {
       "title": "FUNtasic Precure!",
       "malid": 65548,
       "anidbid": 20568,
+      "tvdbid": 485696,
       "type": "tv",
       "releaseDate": "2027"
    },
@@ -219406,9 +219473,238 @@
       "releaseDate": ""
    },
    {
+      "title": "Hitozuma Ona Pet Yukino-san Chounaikai Onsen Ryokou Zenra Bus Guide!",
+      "malid": 65566,
+      "type": "ova",
+      "releaseDate": "2027-02-26"
+   },
+   {
+      "title": "Otaku Tomodachi to no Sex wa Saikou ni Kimochi Ii The Animation",
+      "malid": 65567,
+      "type": "ova",
+      "releaseDate": "2027-01-29"
+   },
+   {
+      "title": "Sakura Saku Chiru Hanabira",
+      "malid": 65568,
+      "type": "ova",
+      "releaseDate": "2026-12-25"
+   },
+   {
+      "title": "Kounai de Ichiban Kawaikute Ichiban Oppai ga Dekakute Ichiban Okazu ni Sareteru Ichiban Sukebe na Etou-san",
+      "malid": 65569,
+      "type": "ova",
+      "releaseDate": "2027-02-05"
+   },
+   {
+      "title": "Chu-Chu-Chu",
+      "malid": 65575,
+      "type": "music",
+      "releaseDate": "2013-02-08"
+   },
+   {
+      "title": "Bishoujo OL Noya Cutey Hayaku",
+      "malid": 65576,
+      "type": "cm",
+      "releaseDate": "2017-06-06"
+   },
+   {
       "title": "Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta",
       "malid": 65584,
       "type": "tv",
       "releaseDate": "2027-01-07"
+   },
+   {
+      "title": "Umineko no Naku Koro ni (Shinsaku Animation)",
+      "malid": 65585,
+      "type": "unknown",
+      "releaseDate": ""
+   },
+   {
+      "title": "Hinona no Koro: Corona no Hi no",
+      "malid": 65588,
+      "type": "movie",
+      "releaseDate": "2026"
+   },
+   {
+      "title": "Frypan DJ!",
+      "malid": 65589,
+      "type": "music",
+      "releaseDate": "2026-10-01"
+   },
+   {
+      "title": "Ano Door no Mukou ni",
+      "malid": 65590,
+      "type": "music",
+      "releaseDate": "2026-10-01"
+   },
+   {
+      "title": "Zettai Seiten!!",
+      "malid": 65591,
+      "type": "music",
+      "releaseDate": "2026-10-01"
+   },
+   {
+      "title": "Halo (2026)",
+      "malid": 65594,
+      "type": "music",
+      "releaseDate": "2026-11-27"
+   },
+   {
+      "title": "Fujifilm FX Cassette CMs",
+      "malid": 65596,
+      "type": "cm",
+      "releaseDate": "1974"
+   },
+   {
+      "title": "Hitokoto Gekijou",
+      "enTitle": "One Phrase Theater",
+      "malid": 65597,
+      "type": "ona",
+      "releaseDate": "2012-01-20"
+   },
+   {
+      "title": "Evergreen",
+      "malid": 65599,
+      "type": "music",
+      "releaseDate": "2026-11-30"
+   },
+   {
+      "title": "Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashisugiru\" to Omotteiru",
+      "malid": 65600,
+      "type": "tv",
+      "releaseDate": ""
+   },
+   {
+      "title": "Neko Neko Sangokushi",
+      "malid": 65601,
+      "type": "tv",
+      "releaseDate": "2027-01-18"
+   },
+   {
+      "title": "Eikyuu Shimei Onegaishimasu!",
+      "malid": 65602,
+      "type": "tv",
+      "releaseDate": "2027"
+   },
+   {
+      "title": "Meitantei Conan Movie 30: Futari no Sherlock",
+      "enTitle": "Detective Conan Movie 30: The Two Great Detectives",
+      "malid": 65603,
+      "type": "movie",
+      "releaseDate": "2027-04-16"
+   },
+   {
+      "title": "Shinkalion Trads",
+      "malid": 65605,
+      "type": "ona",
+      "releaseDate": "2026-12-11"
+   },
+   {
+      "title": "Pulse (2026)",
+      "malid": 65606,
+      "type": "music",
+      "releaseDate": "2026-12-01"
+   },
+   {
+      "title": "Kuru Hi mo Neko Me~waku",
+      "malid": 65608,
+      "type": "tv",
+      "releaseDate": "2027-04"
+   },
+   {
+      "title": "Apicchaumon",
+      "malid": 65609,
+      "type": "music",
+      "releaseDate": "2026-12-02"
+   },
+   {
+      "title": "Kamisama Harassment",
+      "malid": 65610,
+      "type": "music",
+      "releaseDate": "2021-08-31"
+   },
+   {
+      "title": "Owattanuki",
+      "malid": 65612,
+      "type": "ona",
+      "releaseDate": "2026-09-28"
+   },
+   {
+      "title": "Koudo ni Hattatsu shita Igaku wa Mahou to Kubetsu ga Tsukanai",
+      "enTitle": "The Isekai Doctor",
+      "malid": 65613,
+      "type": "tv",
+      "releaseDate": "2027-07"
+   },
+   {
+      "title": "Esper Mami (2027)",
+      "malid": 65614,
+      "type": "tv",
+      "releaseDate": "2027-10"
+   },
+   {
+      "title": "Ninja Skooler Pilot Film",
+      "malid": 65615,
+      "type": "ona",
+      "releaseDate": "2026-11-06"
+   },
+   {
+      "title": "Uchuu Senkan Yamato: Kanketsu-hen Zero - Mugen Kouro",
+      "malid": 65616,
+      "type": "unknown",
+      "releaseDate": ""
+   },
+   {
+      "title": "Jump+ Shorts",
+      "malid": 65617,
+      "type": "movie",
+      "releaseDate": "2027"
+   },
+   {
+      "title": "The Lost Seasons",
+      "enTitle": "The Lost Seasons",
+      "malid": 65618,
+      "type": "music",
+      "releaseDate": "2026-12-03"
+   },
+   {
+      "title": "Toushin Tenseiki",
+      "enTitle": "Doom Breaker",
+      "malid": 65620,
+      "type": "unknown",
+      "releaseDate": "2027"
+   },
+   {
+      "title": "Sotsugyou Album no Kanojo-tachi",
+      "malid": 65622,
+      "type": "tv",
+      "releaseDate": ""
+   },
+   {
+      "title": "Mini Purple",
+      "enTitle": "Mini Purple",
+      "malid": 65623,
+      "type": "ona",
+      "releaseDate": "2025-02-28"
+   },
+   {
+      "title": "Ave Mujica Manner Kouza Gekijou",
+      "enTitle": "Ave Mujica Etiquette Lectures Theater",
+      "malid": 65629,
+      "type": "movie",
+      "releaseDate": "2026-10-16"
+   },
+   {
+      "title": "Kuma no Gakkou no Chiisana Ohanashi",
+      "malid": 65630,
+      "type": "special",
+      "releaseDate": "2011-06-24"
+   },
+   {
+      "title": "Douluo Dalu Movie: Shen Jie Chuanshuo",
+      "malid": 65631,
+      "type": "movie",
+      "releaseDate": ""
    }
 ]
