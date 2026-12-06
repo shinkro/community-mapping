@@ -4027,10 +4027,6 @@ animeMovies:
       tmdbid: 0
       malid: 45065
 
-    - mainTitle: Luxing Ba! Jingdizhiwa
-      tmdbid: 0
-      malid: 45066
-
     - mainTitle: Fuaxiao Chuanqi
       tmdbid: 0
       malid: 45068
@@ -6431,10 +6427,6 @@ animeMovies:
       tmdbid: 0
       malid: 62061
 
-    - mainTitle: First Light
-      tmdbid: 0
-      malid: 62072
-
     - mainTitle: Wanted
       tmdbid: 0
       malid: 62104
@@ -6519,10 +6511,6 @@ animeMovies:
       tmdbid: 0
       malid: 62441
 
-    - mainTitle: 'Hou Yi: Jian Shen'
-      tmdbid: 0
-      malid: 62442
-
     - mainTitle: 'Dinoman: Mudeungsan Gonglyongui Tansaeng'
       tmdbid: 0
       malid: 62460
@@ -6554,6 +6542,10 @@ animeMovies:
     - mainTitle: Tanglang
       tmdbid: 0
       malid: 62575
+
+    - mainTitle: 'Jian Lai Movie: Shisan Zhi Zheng'
+      tmdbid: 0
+      malid: 62729
 
     - mainTitle: Rest (Movie)
       tmdbid: 0
@@ -7090,4 +7082,24 @@ animeMovies:
     - mainTitle: 'Zhu Zhu Xia: Hai Yang Ri Ji'
       tmdbid: 0
       malid: 65559
+
+    - mainTitle: 'Hinona no Koro: Corona no Hi no'
+      tmdbid: 0
+      malid: 65588
+
+    - mainTitle: 'Meitantei Conan Movie 30: Futari no Sherlock'
+      tmdbid: 0
+      malid: 65603
+
+    - mainTitle: Jump+ Shorts
+      tmdbid: 0
+      malid: 65617
+
+    - mainTitle: Ave Mujica Manner Kouza Gekijou
+      tmdbid: 0
+      malid: 65629
+
+    - mainTitle: 'Douluo Dalu Movie: Shen Jie Chuanshuo'
+      tmdbid: 0
+      malid: 65631
 
