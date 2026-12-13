@@ -4027,10 +4027,6 @@ animeMovies:
       tmdbid: 0
       malid: 45065
 
-    - mainTitle: Luxing Ba! Jingdizhiwa
-      tmdbid: 0
-      malid: 45066
-
     - mainTitle: Fuaxiao Chuanqi
       tmdbid: 0
       malid: 45068
@@ -4154,10 +4150,6 @@ animeMovies:
     - mainTitle: Annyeong Jadoo Movie
       tmdbid: 0
       malid: 48279
-
-    - mainTitle: 'Taoleujima Beoseuteo: Beullaeg-Eosseolteuui Gwihwan'
-      tmdbid: 0
-      malid: 48345
 
     - mainTitle: Nu ta
       tmdbid: 0
@@ -6431,10 +6423,6 @@ animeMovies:
       tmdbid: 0
       malid: 62061
 
-    - mainTitle: First Light
-      tmdbid: 0
-      malid: 62072
-
     - mainTitle: Wanted
       tmdbid: 0
       malid: 62104
@@ -6519,10 +6507,6 @@ animeMovies:
       tmdbid: 0
       malid: 62441
 
-    - mainTitle: 'Hou Yi: Jian Shen'
-      tmdbid: 0
-      malid: 62442
-
     - mainTitle: 'Dinoman: Mudeungsan Gonglyongui Tansaeng'
       tmdbid: 0
       malid: 62460
@@ -6554,6 +6538,10 @@ animeMovies:
     - mainTitle: Tanglang
       tmdbid: 0
       malid: 62575
+
+    - mainTitle: 'Jian Lai Movie: Shisan Zhi Zheng'
+      tmdbid: 0
+      malid: 62729
 
     - mainTitle: Rest (Movie)
       tmdbid: 0
@@ -7090,4 +7078,108 @@ animeMovies:
     - mainTitle: 'Zhu Zhu Xia: Hai Yang Ri Ji'
       tmdbid: 0
       malid: 65559
+
+    - mainTitle: 'Hinona no Koro: Corona no Hi no'
+      tmdbid: 0
+      malid: 65588
+
+    - mainTitle: 'Meitantei Conan Movie 30: Futari no Sherlock'
+      tmdbid: 0
+      malid: 65603
+
+    - mainTitle: Jump+ Shorts
+      tmdbid: 0
+      malid: 65617
+
+    - mainTitle: Ave Mujica Manner Kouza Gekijou
+      tmdbid: 0
+      malid: 65629
+
+    - mainTitle: 'Douluo Dalu Movie: Shen Jie Chuanshuo'
+      tmdbid: 0
+      malid: 65631
+
+    - mainTitle: 'Henkei Sakuhin Dai 4-ban: Ekiga'
+      tmdbid: 0
+      malid: 65646
+
+    - mainTitle: 'Henkei Sakuhin Dai 3-ban: Mixed Juice'
+      tmdbid: 0
+      malid: 65656
+
+    - mainTitle: Onishime Otabe
+      tmdbid: 0
+      malid: 65670
+
+    - mainTitle: Senshokutai no Koibito
+      tmdbid: 0
+      malid: 65671
+
+    - mainTitle: Mrs. Kabagodzilla
+      tmdbid: 0
+      malid: 65674
+
+    - mainTitle: Kamisama no Harawata
+      tmdbid: 0
+      malid: 65676
+
+    - mainTitle: Haru no Kaze (Movie)
+      tmdbid: 0
+      malid: 65677
+
+    - mainTitle: Youkoso Boku desu Sen
+      tmdbid: 0
+      malid: 65678
+
+    - mainTitle: Rokumon Haka
+      tmdbid: 0
+      malid: 65679
+
+    - mainTitle: Reikyuugyo no Lullaby
+      tmdbid: 0
+      malid: 65683
+
+    - mainTitle: Kaijuu Furo
+      tmdbid: 0
+      malid: 65684
+
+    - mainTitle: Okuba ni Sayonara
+      tmdbid: 0
+      malid: 65685
+
+    - mainTitle: Kyouhakuteki na Chijo ni Tsuite Kaeru
+      tmdbid: 0
+      malid: 65686
+
+    - mainTitle: Ahiru ga Tonda Hi
+      tmdbid: 0
+      malid: 65687
+
+    - mainTitle: Iki ga Dekinai
+      tmdbid: 0
+      malid: 65696
+
+    - mainTitle: The Balloon Catcher
+      tmdbid: 0
+      malid: 65697
+
+    - mainTitle: Shoujo Icon
+      tmdbid: 0
+      malid: 65702
+
+    - mainTitle: 'Crayon Shin-chan Movie 35: Chichin o Puipui! Mahou no Ahoo New World'
+      tmdbid: 0
+      malid: 65703
+
+    - mainTitle: Moon
+      tmdbid: 0
+      malid: 65715
+
+    - mainTitle: Taigyo no Yome
+      tmdbid: 0
+      malid: 65717
+
+    - mainTitle: Mine (Movie)
+      tmdbid: 0
+      malid: 65719
 
