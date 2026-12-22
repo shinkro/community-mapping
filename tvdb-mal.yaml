@@ -444,7 +444,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 67
-      title: 'Basilisk: Kouga Ninpou Chou'
+      title: 'Basilisk: Kouga Ninpouchou'
       type: tv
       tvdbid: 78881
       tvdbseason: 1
@@ -4516,7 +4516,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 660
-      title: Denshin Mamotte Shugogetten
+      title: Denshin Mamotte Shugogetten!
       type: ova
       tvdbid: 75002
       tvdbseason: 2
@@ -46632,7 +46632,7 @@ AnimeMap:
 
     - malid: 57315
       title: 'Meitou "Isekai no Yu" Kaitakuki: Around 40 Onsen Mania no Tensei Saki wa, Nonbiri Onsen Tengoku deshita'
-      type: tv
+      type: ona
       tvdbid: 442690
       tvdbseason: 1
       start: 0
@@ -47136,7 +47136,7 @@ AnimeMap:
 
     - malid: 57990
       title: Zombie no Afureta Sekai de Ore dake ga Osowarenai
-      type: tv
+      type: ona
       tvdbid: 445583
       tvdbseason: 1
       start: 0
@@ -47739,7 +47739,7 @@ AnimeMap:
 
     - malid: 58833
       title: Kakushite! Makina-san!!
-      type: tv
+      type: ona
       tvdbid: 449914
       tvdbseason: 1
       start: 0
@@ -48440,7 +48440,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 59467
-      title: Chiyu Mahou no Machigatta Tsukaikata 2nd Season
+      title: Chiyu Mahou no Machigatta Tsukaikata Season 2
       type: tv
       tvdbid: 415440
       tvdbseason: 2
@@ -50084,7 +50084,7 @@ AnimeMap:
 
     - malid: 61142
       title: Sawaranaide Kotesashi-kun
-      type: tv
+      type: ona
       tvdbid: 460974
       tvdbseason: 1
       start: 0
@@ -51686,7 +51686,7 @@ AnimeMap:
 
     - malid: 62983
       title: Marika-chan no Koukando wa Bukkowareteiru
-      type: tv
+      type: ona
       tvdbid: 471300
       tvdbseason: 1
       start: 0
@@ -51929,7 +51929,7 @@ AnimeMap:
 
     - malid: 63310
       title: Ingoku Danchi
-      type: tv
+      type: ona
       tvdbid: 473930
       tvdbseason: 1
       start: 0
