@@ -2791,7 +2791,7 @@ animeMovies:
       tmdbid: 0
       malid: 43386
 
-    - mainTitle: Jin Se De Da Yan
+    - mainTitle: Jin Se de Da Yan
       tmdbid: 0
       malid: 43389
 
@@ -2867,7 +2867,7 @@ animeMovies:
       tmdbid: 0
       malid: 43412
 
-    - mainTitle: Effendi De Gushi
+    - mainTitle: Effendi de Gushi
       tmdbid: 0
       malid: 43447
 
@@ -6539,6 +6539,10 @@ animeMovies:
       tmdbid: 0
       malid: 62575
 
+    - mainTitle: Build
+      tmdbid: 0
+      malid: 62611
+
     - mainTitle: 'Jian Lai Movie: Shisan Zhi Zheng'
       tmdbid: 0
       malid: 62729
@@ -6971,14 +6975,6 @@ animeMovies:
       tmdbid: 0
       malid: 65203
 
-    - mainTitle: 'Future GPX Cyber Formula: Early Days Renewal Movie Edition'
-      tmdbid: 0
-      malid: 65246
-
-    - mainTitle: Future GPX Cyber Formula Asurada
-      tmdbid: 0
-      malid: 65247
-
     - mainTitle: 'Made in Abyss: Mezameru Shinpi Part 2'
       tmdbid: 0
       malid: 65248
@@ -7226,4 +7222,68 @@ animeMovies:
     - mainTitle: Dandadan Movie
       tmdbid: 0
       malid: 65794
+
+    - mainTitle: Kai no Uta
+      tmdbid: 0
+      malid: 65804
+
+    - mainTitle: 99 Ganghwa Namu Mongdungi
+      tmdbid: 0
+      malid: 65817
+
+    - mainTitle: Naita Aooni
+      tmdbid: 0
+      malid: 65848
+
+    - mainTitle: Romance of the Turn
+      tmdbid: 0
+      malid: 65849
+
+    - mainTitle: Daijoubu.
+      tmdbid: 0
+      malid: 65850
+
+    - mainTitle: Inherit
+      tmdbid: 0
+      malid: 65857
+
+    - mainTitle: Miria to Mizukagami no Kuni
+      tmdbid: 0
+      malid: 65864
+
+    - mainTitle: Shunrai
+      tmdbid: 0
+      malid: 65866
+
+    - mainTitle: City of Willden
+      tmdbid: 0
+      malid: 65868
+
+    - mainTitle: Sagashimono (Movie)
+      tmdbid: 0
+      malid: 65876
+
+    - mainTitle: With Me.
+      tmdbid: 0
+      malid: 65883
+
+    - mainTitle: Emigre
+      tmdbid: 0
+      malid: 65886
+
+    - mainTitle: Biwa no Naru Yama
+      tmdbid: 0
+      malid: 65888
+
+    - mainTitle: 'Shizuki Tadao: "Sakoku" wo Kaita Otoko'
+      tmdbid: 0
+      malid: 65897
+
+    - mainTitle: Aoi Shiro
+      tmdbid: 0
+      malid: 65899
+
+    - mainTitle: Watashi wo Mitsukete
+      tmdbid: 0
+      malid: 65903
 

@@ -31504,7 +31504,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 4049
-      title: 'Mafukiden: Pandarian'
+      title: Madoukiden Pandarian
       type: tv
       tvdbid: 0
       tvdbseason: 0
@@ -55323,7 +55323,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 10213
-      title: Maji de Watashi ni Koi Shinasai!
+      title: Maji de Watashi ni Koi Shinasai!!
       type: tv
       tvdbid: 252343
       tvdbseason: 1
@@ -69913,7 +69913,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 17743
-      title: 'Maoyuu Maou Yuusha: Kono Monogatari wa, Niku dake de wa Nai no ja!'
+      title: 'Maoyuu Maou Yuusha: Kono Monogatari wa, Daniku dake de wa Nai no ja!'
       type: tv_special
       tvdbid: 0
       tvdbseason: 0
@@ -121110,7 +121110,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 36204
-      title: Tokimeki Restaurant☆☆☆  MIRACLE6 Movie
+      title: Tokimeki Restaurant☆☆☆ MIRACLE6 Movie
       type: movie
       tvdbid: 0
       tvdbseason: 0
@@ -156829,7 +156829,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 43389
-      title: Jin Se De Da Yan
+      title: Jin Se de Da Yan
       type: movie
       tvdbid: 0
       tvdbseason: 0
@@ -157207,7 +157207,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 43447
-      title: Effendi De Gushi
+      title: Effendi de Gushi
       type: movie
       tvdbid: 0
       tvdbseason: 0
@@ -187708,7 +187708,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 48334
-      title: Chilingchiling Secret Jouju
+      title: Chiring Chiring Secret Jouju
       type: tv
       tvdbid: 0
       tvdbseason: 0
@@ -193225,7 +193225,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 49831
-      title: 'Black★★Rock Shooter:  Dawn Fall'
+      title: 'Black★★Rock Shooter: Dawn Fall'
       type: tv
       tvdbid: 410063
       tvdbseason: 1
@@ -254249,7 +254249,7 @@ AnimeMap:
 
     - malid: 60979
       title: 'Secret Jouju: Byeol-ui Boseog'
-      type: ona
+      type: tv
       tvdbid: 0
       tvdbseason: 0
       start: 0
@@ -254321,7 +254321,7 @@ AnimeMap:
 
     - malid: 60990
       title: 'Secret Jouju: Byeorui Yeosin'
-      type: ona
+      type: tv
       tvdbid: 0
       tvdbseason: 0
       start: 0
@@ -254464,7 +254464,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 61012
-      title: Toaru Kagaku no Railgun 4th Season
+      title: Toaru Kagaku no Railgun F
       type: tv
       tvdbid: 114921
       tvdbseason: 4
@@ -257533,7 +257533,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 61585
-      title: Peng Ran Xindong PV
+      title: Peng Ran Xindong
       type: pv
       tvdbid: 0
       tvdbseason: 0
@@ -261744,6 +261744,15 @@ AnimeMap:
       useMapping: false
       animeMapping: []
 
+    - malid: 62326
+      title: Amaku Izanau Tatemono Jiken
+      type: pv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
     - malid: 62328
       title: Sister Breeder
       type: ova
@@ -263004,6 +263013,15 @@ AnimeMap:
       useMapping: false
       animeMapping: []
 
+    - malid: 62529
+      title: Light Our Way
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
     - malid: 62530
       title: Blue Gale Xabungle Side L
       type: pv
@@ -263045,6 +263063,15 @@ AnimeMap:
       type: tv
       tvdbid: 468399
       tvdbseason: 1
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 62536
+      title: Moonphase Waltz
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
       start: 0
       useMapping: false
       animeMapping: []
@@ -263112,6 +263139,15 @@ AnimeMap:
       useMapping: false
       animeMapping: []
 
+    - malid: 62545
+      title: Remote☆Host Petit
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
     - malid: 62546
       title: 'Kimetsu no Yaiba Movie 2: Mugenjou-hen'
       type: movie
@@ -263159,6 +263195,15 @@ AnimeMap:
 
     - malid: 62552
       title: 'BeyWarriors: Cyborg Specials'
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 62555
+      title: Hamikuma Tanjou Hiwa
       type: ona
       tvdbid: 0
       tvdbseason: 0
@@ -263529,6 +263574,15 @@ AnimeMap:
     - malid: 62610
       title: Mafiosa
       type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 62611
+      title: Build
+      type: movie
       tvdbid: 0
       tvdbseason: 0
       start: 0
@@ -274993,7 +275047,7 @@ AnimeMap:
       animeMapping: []
 
     - malid: 64779
-      title: Seeing Double
+      title: Ra On-ui Namja
       type: ova
       tvdbid: 0
       tvdbseason: 0
@@ -279888,6 +279942,24 @@ AnimeMap:
       useMapping: false
       animeMapping: []
 
+    - malid: 65787
+      title: Utsusu Kagami
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65788
+      title: Zan Pilot Film
+      type: pv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
     - malid: 65792
       title: 'Garou Densetsu: CotW x Street Fighter'
       type: pv
@@ -279909,6 +279981,1140 @@ AnimeMap:
     - malid: 65794
       title: Dandadan Movie
       type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65799
+      title: Tank Chair Season 2
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65803
+      title: 'Pui Pui Molcar: Special Cake wa Doko?'
+      type: tv_special
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65804
+      title: Kai no Uta
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65806
+      title: Yoku Aru Reijou Tensei dato Omotta noni
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65808
+      title: Baron
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65809
+      title: Patchwork Hero
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65810
+      title: Chounouryoku Idol Charms!! 1st Animation PV
+      type: pv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65811
+      title: Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? Hangure-hen
+      type: unknown
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65812
+      title: Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65814
+      title: Momomo! Ninimo
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65815
+      title: Tensei shitara Slime Datta Ken 4th Season Part 3
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65816
+      title: 'Ikkitousen: Archetype Advent'
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65817
+      title: 99 Ganghwa Namu Mongdungi
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65818
+      title: 'Gumihodyeon: Yeonui Sijag'
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65819
+      title: 'Geugjangpan Maca and Roni: Gieogtamheom Daesodong!'
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65820
+      title: Maca and Roni 3 Part 2
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65821
+      title: Maca and Roni 4
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65822
+      title: Ghost Band
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65823
+      title: 'Tobot: Daedosiui Yeongungdeul Season 4 — Evolution'
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65824
+      title: Somangyojeong Mongly
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65825
+      title: Myeongtamjeong Ffacce
+      type: tv_special
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65827
+      title: Miho Iyagi
+      type: tv_special
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65828
+      title: Nuan Yang
+      type: pv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65829
+      title: Dino Powers 3
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65830
+      title: Dino Powers 4
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65831
+      title: /Slash
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65832
+      title: Chikyuu no Latair Season 2
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65835
+      title: Choco no Naka ni
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65836
+      title: 'Winticket: Mada Kokorozashi Nakaba'
+      type: cm
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65837
+      title: Golden Phantom PV
+      type: pv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65838
+      title: Tensei shitara Ken deshita III
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65839
+      title: '#Compass 10-shuunen Kinen Anime'
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65840
+      title: Kikansha no Mahou wa Tokubetsu desu 3rd Season
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65841
+      title: Gattai-shin Series 2
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65842
+      title: Magazine House 30th Anniversary
+      type: cm
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65843
+      title: Korette Proseka?
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65844
+      title: 'Shironeko Project: Original Horizon - Uketsugareshi Kizuna Animation PV'
+      type: pv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65845
+      title: Shinigami-san wa Yomei Hantoshi
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65846
+      title: Kamibiki no Monarch CM
+      type: cm
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65847
+      title: Isshun no Yume
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65848
+      title: Naita Aooni
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65849
+      title: Romance of the Turn
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65850
+      title: Daijoubu.
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65851
+      title: Soumatou (2022)
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65852
+      title: Naui Gwiyeoun Goesugun
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65853
+      title: Spotter
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65857
+      title: Inherit
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65862
+      title: Sweet Dreams
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65864
+      title: Miria to Mizukagami no Kuni
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65865
+      title: Tokyo Blue
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65866
+      title: Shunrai
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65868
+      title: City of Willden
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65872
+      title: Shinbi Halmang
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65874
+      title: Horangi Deureowayo 2
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65876
+      title: Sagashimono (Movie)
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65877
+      title: Majo no Kokoro wa Koneko no Me
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65878
+      title: Jixie Hua
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65879
+      title: Yu Zhong Taoyi
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65880
+      title: Qin Yu
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65881
+      title: Hane wo Hirogete
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65883
+      title: With Me.
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65884
+      title: Endroll
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65885
+      title: Yawaraka na Shiro
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65886
+      title: Emigre
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65887
+      title: Celebrator
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65888
+      title: Biwa no Naru Yama
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65889
+      title: Wendy Syndrome
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65890
+      title: Don't Worry Be Happy!
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65891
+      title: Umi no Otoshigo
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65892
+      title: Voynich
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65894
+      title: 'Xi Yangyang Yu Hui Tailang: Pojie Shanhai Jue'
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65895
+      title: My Wonderland
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65896
+      title: The Filmament
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65897
+      title: 'Shizuki Tadao: "Sakoku" wo Kaita Otoko'
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65898
+      title: Yozora wo Kakeru
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65899
+      title: Aoi Shiro
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65900
+      title: Amageshiki
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65901
+      title: Blue Lemonade
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65902
+      title: Kangetsukyou
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65903
+      title: Watashi wo Mitsukete
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65904
+      title: Hoshimachi no Eki de
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65906
+      title: Chiring Chiring Secret Jouju 2nd Season
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65907
+      title: Chiring Chiring Secret Jouju 3rd Season
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65908
+      title: Chiring Chiring Secret Jouju 4th Season
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65909
+      title: Chiring Chiring Secret Jouju 5th Season
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65910
+      title: Chiring Chiring Secret Jouju 6th Season
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65911
+      title: Chiring Chiring Secret Jouju 7th Season
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65912
+      title: Chiring Chiring Secret Jouju 8th Season
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65913
+      title: Chiring Chiring Secret Jouju 9th Season
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65914
+      title: Chiring Chiring Secret Jouju 10th Season
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65915
+      title: Chiring Chiring Secret Jouju 11th Season
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65916
+      title: Chiring Chiring Secret Jouju 12th Season
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65917
+      title: Chiring Chiring Secret Jouju 13th Season
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65918
+      title: 'Secret Jouju: Byeorui Yeosin Season 2'
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65919
+      title: 'Secret Jouju: Byeorui Yeosin Season 3'
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65920
+      title: 'Secret Jouju: Byeorui Yeosin Season 4'
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65921
+      title: 'Secret Jouju: Byeorui Yeosin Season 5'
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65923
+      title: 'Secret Jouju: Best Friends'
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65924
+      title: 'Secret Jouju: Best Friends Season 2'
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65925
+      title: 'Secret Jouju: Byeol-ui Boseog Season 2'
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65926
+      title: 'Secret Jouju: Byeol-ui Boseog Season 3'
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65927
+      title: Hotaru no Yomeiri 2nd Season
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65930
+      title: Unready World
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65931
+      title: Shining Phrase!
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65932
+      title: Tonzuriot
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65933
+      title: Gotcha!!
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65934
+      title: Sweet Surprise
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65935
+      title: Hikaru Nara
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65936
+      title: Tell Your World (VSPO! cover)
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65937
+      title: 'Beuledeu Ibalso: Moono-waui Jou'
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65938
+      title: Mr. Music
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65939
+      title: Keunippeuni Hieolojeu
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65940
+      title: Keunippeuni Hieolojeu 2
+      type: ona
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65941
+      title: 'Beuledeu Ibalso 4: Chokollis Maeul Chugje'
+      type: tv_special
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65942
+      title: Beuledeuwa Wilkeuui Segyeyeohaeng
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65943
+      title: Beuledeuwa Wilkeuui Segyeyeohaeng Part 2
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65944
+      title: Beuledeuwa Wilkeuui Segyeyeohaeng Part 3
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65945
+      title: 'Beuledeu Ibalso: Beuledeuwa Wilkeuui Time Machine'
+      type: movie
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65956
+      title: Kirakira☆Kidin!
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65958
+      title: Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu 2nd Season
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65959
+      title: Black Clover Final Season
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65960
+      title: Incheon Uigyejeol
+      type: cm
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65961
+      title: Ground Crew Toto
+      type: tv
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65965
+      title: Ginaeanjeon Yeongsang
+      type: cm
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65966
+      title: Minna~!
+      type: music
+      tvdbid: 0
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
+    - malid: 65973
+      title: Ao no Hako Season 3
+      type: tv
       tvdbid: 0
       tvdbseason: 0
       start: 0
