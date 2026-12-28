@@ -46738,6 +46738,15 @@ AnimeMap:
       useMapping: false
       animeMapping: []
 
+    - malid: 57487
+      title: Rising Impact
+      type: ona
+      tvdbid: 443124
+      tvdbseason: 1
+      start: 0
+      useMapping: false
+      animeMapping: []
+
     - malid: 57502
       title: 'Meiji Gekken: 1874'
       type: tv
