@@ -51108,6 +51108,15 @@ AnimeMap:
       useMapping: false
       animeMapping: []
 
+    - malid: 62270
+      title: 'BanG Dream! Ave Mujica: Prima Aurora'
+      type: movie
+      tvdbid: 439765
+      tvdbseason: 0
+      start: 0
+      useMapping: false
+      animeMapping: []
+
     - malid: 62276
       title: Guimi Zhi Zhu Specials
       type: ona
